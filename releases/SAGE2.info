@@ -1,0 +1,11 @@
+Sage II (Sage Computer Technology)
+Year:    1982
+Country: USA
+CPU:     68000@8Mhz
+Memory:  512Kb
+Video:   terminal 80x24
+System:  UCSD p-System, CP/M-68K
+----------------------------
+Needs SAGE2.ROM in the root
+Put a system disk in 0
+and Reset

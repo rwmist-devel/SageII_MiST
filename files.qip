@@ -1,0 +1,20 @@
+# Files common to every board. The paths go through qip_path so they work from
+# the project of each board (boards/<board>/). The PLL, the .sdc and the board
+# macros are in each .qsf.
+set_global_assignment -name SEARCH_PATH [file join $::quartus(qip_path) fx68k]
+set_global_assignment -name QIP_FILE [file join $::quartus(qip_path) mist-modules/mist.qip]
+set_global_assignment -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) fx68k/fx68k.sv]
+set_global_assignment -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) fx68k/fx68kAlu.sv]
+set_global_assignment -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) fx68k/uaddrPla.sv]
+set_global_assignment -name VERILOG_FILE [file join $::quartus(qip_path) rtl/user_io_sd.v]
+set_global_assignment -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) rtl/sage_font.sv]
+set_global_assignment -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) rtl/sage_chips.sv]
+set_global_assignment -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) rtl/sage_kbd.sv]
+set_global_assignment -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) rtl/sage_term.sv]
+set_global_assignment -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) rtl/sage_screen.sv]
+set_global_assignment -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) rtl/sage_video.sv]
+set_global_assignment -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) rtl/sage_fdc.sv]
+set_global_assignment -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) rtl/sdram_sage.sv]
+set_global_assignment -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) rtl/sage2.sv]
+set_global_assignment -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) rtl/hdmi_sidi128.sv]
+set_global_assignment -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) rtl/sage2_mist_top.sv]

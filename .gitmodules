@@ -1,0 +1,6 @@
+[submodule "fx68k"]
+	path = fx68k
+	url = https://github.com/ijor/fx68k.git
+[submodule "mist-modules"]
+	path = mist-modules
+	url = https://github.com/teiram/mist-modules.git

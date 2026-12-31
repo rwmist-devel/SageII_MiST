@@ -1,0 +1,10 @@
+output_files/
+db/
+incremental_db/
+build_id.v
+*.qws
+*.bak
+greybox_tmp/
+__pycache__/
+SAGE2.ROM
+*.pyc

@@ -1,0 +1,4 @@
+set_location_assignment PIN_AF4 -to UART_TX
+set_location_assignment PIN_AE5 -to UART_RX
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to UART_RX
+set_global_assignment -name SEED 2
