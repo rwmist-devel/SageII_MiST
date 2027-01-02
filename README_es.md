@@ -125,9 +125,9 @@ Compila y cumple los tiempos en las cuatro placas (MiST con Quartus 13.1, las de
 
 | | MiST | SiDi | SiDi128 | Poseidon |
 |---|---|---|---|---|
-| Elementos lógicos | 14.266 (58 %) | 13.910 (62 %) | 15.124 (13 %) | 14.005 (9 %) |
+| Elementos lógicos | 14.282 (58 %) | 13.907 (62 %) | 15.084 (13 %) | 13.986 (9 %) |
 | Bloques de memoria M9K | 34 de 66 | 34 de 66 | 43 de 432 | 34 de 720 |
-| Peor setup / hold | 0,57 / 0,13 ns | 0,40 / 0,14 ns | 0,53 / 0,13 ns | 1,35 / 0,07 ns |
+| Peor setup / hold | 0,99 / 0,14 ns | 0,36 / 0,15 ns | 0,66 / 0,13 ns | 1,37 / 0,04 ns |
 
 Está probado en simulación con la máquina completa: CP/M-68K 1.2 (con MINCE, PIP y SAGE4UTL) y el UCSD p-System IV.13. **Todavía no se ha probado en ninguna placa.**
 Los tiempos de espera del ordenador son aproximados.

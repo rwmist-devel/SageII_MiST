@@ -19,6 +19,19 @@ fx68k@0602ee4 (ijor), mist-modules@d239442. Partes que vienen de otros cores de 
 - En la máquina completa: PIP con verificación, y cambio de disco en mitad del formateo de SAGE4UTL: el disco viejo queda con las 21 pistas hechas y ninguna a medias. SAGE4UTL no se para: reintenta
   y sigue con órdenes nuevas en el disco nuevo. Eso no lo puede evitar el controlador.
 
+## 2/1/2027: user_io_sd.v, montaje justo antes de la escritura
+- `rtl/user_io_sd.v` pasa a ser el mismo que el de los demás cores (QX10_MiST, 1/1/2027): anula también una escritura pedida
+  en los tres relojes que siguen al montaje de otro disco, antes de que el core pueda saberlo. Es un caso muy improbable.
+- `sim/sd.sh`, 20 semillas: 0 escrituras equivocadas.
+
+- Compilación (2/1/2027, Quartus 17.0.2; MiST con 13.1.4):
+
+| | MiST | SiDi | SiDi128 | Poseidon |
+|---|---|---|---|---|
+| Elementos lógicos | 14.282 (58 %) | 13.907 (62 %) | 15.084 (13 %) | 13.986 (9 %) |
+| Bloques de memoria M9K | 34 de 66 | 34 de 66 | 43 de 432 | 34 de 720 |
+| Peor setup / hold | 0,99 / 0,14 ns | 0,36 / 0,15 ns | 0,66 / 0,13 ns | 1,37 / 0,04 ns |
+
 ## Cosas que no eran evidentes
 - **Error de bus**: la ROM mide la memoria de 128 en 128 KB hasta que una dirección no contesta, y los sistemas buscan así la placa de la Sage IV (FFC503, FFC507, FFC583, FFC587).
   MAME no lo da. Los 16 us de espera son una suposición.

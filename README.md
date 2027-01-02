@@ -125,9 +125,9 @@ It compiles and meets the timing on the four boards (MiST with Quartus 13.1, the
 
 | | MiST | SiDi | SiDi128 | Poseidon |
 |---|---|---|---|---|
-| Logic elements | 14,266 (58 %) | 13,910 (62 %) | 15,124 (13 %) | 14,005 (9 %) |
+| Logic elements | 14,282 (58 %) | 13,907 (62 %) | 15,084 (13 %) | 13,986 (9 %) |
 | M9K memory blocks | 34 of 66 | 34 of 66 | 43 of 432 | 34 of 720 |
-| Worst setup / hold | 0.57 / 0.13 ns | 0.40 / 0.14 ns | 0.53 / 0.13 ns | 1.35 / 0.07 ns |
+| Worst setup / hold | 0.99 / 0.14 ns | 0.36 / 0.15 ns | 0.66 / 0.13 ns | 1.37 / 0.04 ns |
 
 It has been tested in simulation with the whole machine: CP/M-68K 1.2 (with MINCE, PIP and SAGE4UTL) and the UCSD p-System IV.13. **It has not been tested on a board
 yet.** The wait times of the computer are approximate.
